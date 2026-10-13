@@ -1,0 +1,1 @@
+Bagian ini mencakup aspek masukan. Apa saja tipe masukan, bagaimana diprosesnya, apakah varian yang mendukung kombinasi bahasa dan skrip sudah tersedia, dan dokumentasi bagaimana tahap pengembangan dukungan untuk kombinasi bahasa dan/atau skrip baru.
